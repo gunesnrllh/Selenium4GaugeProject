@@ -1,12 +1,12 @@
 # PROD-6685 sıralama kontrolü
 
 Dev ortamında yalnızca aşağıdaki dört senaryoyu seçin ve All-in-One ile çalıştırın.
-Müşteri logundaki liste sırası:
+Dört spec aynı specs/ klasöründedir. Plan seçiminde kullanılacak dosyalar:
 
-1. specs/sendNotification/sendNotification.spec
-2. specs/pushSms/pushSms.spec
-3. specs/sendSms/sendSms.spec
-4. specs/sendPush/sendPush.spec
+1. specs/sendNotification.spec
+2. specs/pushSms.spec
+3. specs/sendSms.spec
+4. specs/sendPush.spec
 
 Her dosyada bir bağımsız senaryo vardır. Ortak tag: `all-in-one-order-repro`.
 Executor logunda `[ALL_IN_ONE_ORDER]` satırlarını karşılaştırın.
