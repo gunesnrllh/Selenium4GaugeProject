@@ -3,4 +3,4 @@
 ## sendNotification execution order
 Tags: all-in-one-order-repro, order-sendNotification
 
-* Record All in One execution order for "specs/sendNotification.spec"
+* Record All in One execution order for "specs/sendNotification/sendNotification.spec"
